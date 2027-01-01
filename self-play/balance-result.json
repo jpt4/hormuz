@@ -14,7 +14,7 @@
     "UPGRADE_COST_FRACTION_TIER1": 0.29000000000000004,
     "UPGRADE_COST_FRACTION_TIER2": 0.35
   },
-  "timestamp": "2027-01-01T13:02:48.263Z",
-  "cycle": 2,
-  "balanced": true
+  "timestamp": "2027-01-01T13:03:39.069Z",
+  "cycle": 1,
+  "balanced": false
 }
